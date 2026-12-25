@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  width: min(760px, calc(100% - 2rem));
+  margin: 3rem auto 4rem;
+  padding: 2rem;
+  border: 1px solid #dfe5ef;
+  border-radius: 1rem;
+  background: #fff;
+}
+h1 { margin: .2rem 0 1rem; font-size: 1.8rem; }
+h2 { margin: 1.6rem 0 .4rem; font-size: 1.15rem; }
+p, li { line-height: 1.7; }
+.meta { color: #647086; font-size: .9rem; }
+a { color: #2457d6; }
+nav { margin-top: 2rem; }
